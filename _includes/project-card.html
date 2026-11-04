@@ -12,7 +12,12 @@ Usage: {% include project-card.html project=p %}
   </div>
   {% elsif p.cover_image %}
   <div class="card-cover">
-    <img src="{{ p.cover_image | relative_url }}" alt="" loading="lazy" />
+    <img
+      src="{{ p.cover_image | relative_url }}"
+      alt="{{ p.cover_alt_es | default: '' }}"
+      {% if p.cover_alt_es and p.cover_alt_en %}data-alt-es="{{ p.cover_alt_es }}" data-alt-en="{{ p.cover_alt_en }}"{% endif %}
+      loading="lazy"
+    />
   </div>
   {% endif %}
 

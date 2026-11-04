@@ -13,6 +13,8 @@ date: 2026-10-20
 kicker: "Data Visualization · Flourish"
 cover_image: /assets/images/projects/mas-renta-mas-quejas-cover.png
 image: /assets/images/projects/mas-renta-mas-quejas-cover.png
+cover_alt_es: "Gráfico de burbujas interactivo que cruza renta media y quejas municipales por distrito de València."
+cover_alt_en: "Interactive bubble chart crossing average income and municipal complaints by district in València."
 cover_embed: "https://flo.uri.sh/visualisation/30742178/embed"
 tags: [data-visualization, exploratory-analysis, open-data, flourish, excel, bubble-chart, public-participation, urban-intelligence]
 tag_pills:

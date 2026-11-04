@@ -1,5 +1,6 @@
 const languageToggle = document.getElementById("language-toggle");
 const translatableElements = document.querySelectorAll("[data-es][data-en]");
+const translatableAltElements = document.querySelectorAll("[data-alt-es][data-alt-en]");
 const filterButtons = document.querySelectorAll(".filter");
 const labCards = document.querySelectorAll(".project-card");
 
@@ -7,6 +8,13 @@ function setLanguage(language) {
   translatableElements.forEach((element) => {
     if (element.dataset[language] !== undefined) {
       element.textContent = element.dataset[language];
+    }
+  });
+
+  translatableAltElements.forEach((element) => {
+    const key = `alt${language[0].toUpperCase()}${language.slice(1)}`;
+    if (element.dataset[key] !== undefined) {
+      element.alt = element.dataset[key];
     }
   });
 

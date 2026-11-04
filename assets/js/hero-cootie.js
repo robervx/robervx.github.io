@@ -222,7 +222,7 @@ if (heroSection) {
       const colour = sheet(20 + i);
       blot(colour, [0.57, 0.57], 0.15, ink, 40 + i);
       write(colour, word, [0.3, 0.3], [-HALF, -HALF], 0.17, ink, 700, 0.5);
-      const mat = material(colour);
+      const mat = material(colour, THREE.FrontSide);
       const [v0, v1] = corners(normal(K, A0, A1).dot(outside) < 0);
       face(mat, [[0, 0], v0, [1, 1]], P => [P.K[i], P.A[a0], P.O[i]]);
       face(mat, [[0, 0], v1, [1, 1]], P => [P.K[i], P.A[a1], P.O[i]]);

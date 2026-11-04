@@ -49,7 +49,12 @@
       </figure>
       {% elsif page.cover_image %}
       <figure class="project-cover">
-        <img src="{{ page.cover_image | relative_url }}" alt="{{ page.title_es }}" loading="lazy" />
+        <img
+          src="{{ page.cover_image | relative_url }}"
+          alt="{{ page.cover_alt_es | default: page.title_es }}"
+          {% if page.cover_alt_es and page.cover_alt_en %}data-alt-es="{{ page.cover_alt_es }}" data-alt-en="{{ page.cover_alt_en }}"{% endif %}
+          loading="lazy"
+        />
       </figure>
       {% endif %}
 

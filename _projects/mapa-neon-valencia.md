@@ -12,6 +12,8 @@ featured: false
 date: 2026-08-20
 kicker: "Data Science · R"
 cover_image: /assets/images/projects/mapa-neon-valencia-cover.svg
+cover_alt_es: "Mapa oscuro de Valencia con calles en neón y focos de concentración de intervenciones por barrio."
+cover_alt_en: "Dark map of Valencia with neon-lit streets and hotspots of intervention concentration by neighbourhood."
 tags: [urban-intelligence, public-safety, geospatial-analysis, data-visualization, r, cartography, neighbourhood-analysis, decision-support]
 tag_pills:
   - { label: "Geospatial Analysis", group: urban }

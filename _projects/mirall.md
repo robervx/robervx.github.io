@@ -13,6 +13,8 @@ date: 2026-09-28
 kicker: "Urban Intelligence Platform"
 cover_image: /assets/images/projects/mirall-cover.webp
 image: /assets/images/projects/mirall-cover.webp
+cover_alt_es: "Captura de Mirall: mapa de Valencia en tiempo real con paneles de movilidad, calidad del aire y meteorología."
+cover_alt_en: "Screenshot of Mirall: Valencia's real-time map with mobility, air-quality and weather panels."
 tags: [urban-intelligence, open-data, geospatial-analysis, data-visualization, real-time-data, civic-tech, product-thinking, decision-support]
 tag_pills:
   - { label: "Urban Intelligence", group: urban }

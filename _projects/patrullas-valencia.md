@@ -12,6 +12,8 @@ featured: true
 date: 2026-09-15
 kicker: "Data Science · Python"
 cover_image: /assets/images/projects/patrullas-valencia-cover.svg
+cover_alt_es: "Gráfico de barras con la previsión de patrullas necesarias por día de la semana en Valencia."
+cover_alt_en: "Bar chart showing the forecast of patrols needed per day of the week in Valencia."
 tags: [urban-intelligence, public-safety, predictive-modelling, police-operations, resource-planning, data-visualization, python, machine-learning, decision-support]
 tag_pills:
   - { label: "Predictive Modelling", group: ai }
