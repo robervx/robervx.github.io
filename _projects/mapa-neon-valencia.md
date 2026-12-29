@@ -20,6 +20,16 @@ tag_pills:
   - { label: "R", group: data }
 tech: [r, tidyverse, sf, ggplot2, leaflet]
 repo_url: "https://github.com/robervx/mapa-neon-valencia"
+problem_es: "Un cuadro de mando con tablas cuenta cuánto pasa, pero no dónde — y las tablas esconden patrones espaciales que solo se ven sobre un mapa."
+problem_en: "A dashboard full of tables tells you how much is happening, but not where — and tables hide spatial patterns that only show up on a map."
+approach_es: "Cruzar tasas de intervención por barrio con la red de calles real de Valencia (OpenStreetMap) y una capa de densidad de movimiento, en una estética oscura que resalta los focos."
+approach_en: "Overlay neighbourhood intervention rates on Valencia's real street network (OpenStreetMap) with a movement-density layer, in a dark aesthetic that makes hotspots stand out."
+built_es: "Un mapa geoespacial en R (sf, ggplot2, leaflet) con coropletas por barrio, calles en efecto neón y una capa de densidad que cruza concentración con la tipología dominante de intervención."
+built_en: "A geospatial map in R (sf, ggplot2, leaflet) with neighbourhood choropleths, neon-glow streets and a density layer that crosses concentration with the dominant intervention type."
+impact_es: "Un prototipo exploratorio que permite distinguir, de un vistazo, un barrio con un problema puntual de otro con un patrón estructural — pendiente de sustituir los datos sintéticos por el histórico real."
+impact_en: "An exploratory prototype that lets you tell, at a glance, a neighbourhood with a one-off issue apart from one with a structural pattern — still pending real historical data in place of the synthetic set."
+learned_es: "La estética no es solo decorativa: el fondo oscuro con calles en neón responde a cómo el ojo distingue mejor los focos de concentración."
+learned_en: "The aesthetic isn't just decorative: a dark background with neon-glow streets is a deliberate choice, because the eye reads concentration hotspots better that way."
 ---
 
 ## Contexto

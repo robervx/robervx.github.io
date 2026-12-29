@@ -20,6 +20,16 @@ tag_pills:
   - { label: "Geospatial", group: urban }
   - { label: "Product Thinking", group: product }
 tech: [typescript, maplibre, deckgl, pwa, git]
+problem_es: "La información pública de Valencia ya existe, pero vive repartida en diez sitios y formatos distintos — nadie tiene una vista única y en tiempo real de la ciudad."
+problem_en: "Valencia's public information already exists, but it's scattered across ten sites and formats — nobody has a single, real-time view of the city."
+approach_es: "Agregar datos abiertos de movilidad, ambiente y situación urbana en un único panel en tiempo real, sin backend municipal ni framework de componentes — TypeScript vanilla, desarrollo guiado por specs."
+approach_en: "Aggregate open mobility, environmental and situational data into a single real-time panel, with no city-hall backend and no component framework — vanilla TypeScript, spec-driven development."
+built_es: "Una PWA con dos vistas (mapa e inteligencia), 51 de 57 especificaciones ya implementadas, con capas activables y paneles flotantes sobre un mapa MapLibre/deck.gl."
+built_en: "A PWA with two views (map and intelligence), 51 of 57 specs already implemented, with toggleable layers and floating panels over a MapLibre/deck.gl map."
+impact_es: "Un proyecto abierto (MIT) y funcional, no un prototipo: gran parte de la superficie descrita ya está construida y en uso, aunque la identidad visual sigue siendo el próximo foco."
+impact_en: "An open (MIT) project that's actually functional, not a prototype: most of the described surface is already built and in use, though the visual identity is still the next focus."
+learned_es: "Separar con disciplina las decisiones ya cerradas (sin globo 3D, sin framework) de las que siguen abiertas evita reabrir debates que ya estaban resueltos."
+learned_en: "Disciplined separation between decisions already closed (no 3D globe, no component framework) and the ones still open keeps you from reopening debates that were already settled."
 ---
 
 ## Qué es

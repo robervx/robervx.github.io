@@ -1,0 +1,39 @@
+{%- comment -%}
+Renders the project's "ficha": problem, approach, what was built, result and
+what was learned. Each field is optional front matter on the project page —
+only the ones that exist are shown, so placeholder projects render nothing.
+{%- endcomment -%}
+{% if page.problem_es or page.approach_es or page.built_es or page.impact_es or page.learned_es %}
+<div class="project-facts">
+  {% if page.problem_es %}
+  <div class="project-fact">
+    <span class="project-fact-label" data-es="Problema" data-en="Problem">Problema</span>
+    <p data-es="{{ page.problem_es }}" data-en="{{ page.problem_en }}">{{ page.problem_es }}</p>
+  </div>
+  {% endif %}
+  {% if page.approach_es %}
+  <div class="project-fact">
+    <span class="project-fact-label" data-es="Enfoque" data-en="Approach">Enfoque</span>
+    <p data-es="{{ page.approach_es }}" data-en="{{ page.approach_en }}">{{ page.approach_es }}</p>
+  </div>
+  {% endif %}
+  {% if page.built_es %}
+  <div class="project-fact">
+    <span class="project-fact-label" data-es="Qué construí" data-en="What I built">Qué construí</span>
+    <p data-es="{{ page.built_es }}" data-en="{{ page.built_en }}">{{ page.built_es }}</p>
+  </div>
+  {% endif %}
+  {% if page.impact_es %}
+  <div class="project-fact">
+    <span class="project-fact-label" data-es="Resultado" data-en="Result">Resultado</span>
+    <p data-es="{{ page.impact_es }}" data-en="{{ page.impact_en }}">{{ page.impact_es }}</p>
+  </div>
+  {% endif %}
+  {% if page.learned_es %}
+  <div class="project-fact">
+    <span class="project-fact-label" data-es="Qué aprendí" data-en="What I learned">Qué aprendí</span>
+    <p data-es="{{ page.learned_es }}" data-en="{{ page.learned_en }}">{{ page.learned_es }}</p>
+  </div>
+  {% endif %}
+</div>
+{% endif %}
