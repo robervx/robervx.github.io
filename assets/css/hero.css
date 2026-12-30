@@ -9,6 +9,13 @@
   --cc-text: #3c362c;
   --cc-scan: #ffffff;
 
+  /* The 3D paper scene is lit for a white backdrop, so this section always
+     stays light — in dark mode too — regardless of the site-wide theme.
+     Pin the shared text tokens it reads back to their light-theme values. */
+  --text: #161513;
+  --muted: #66615b;
+  --terracotta: #b5654d;
+
   position: relative;
   overflow: hidden;
   width: 100%;
@@ -98,6 +105,10 @@
 .hero-content h1,
 .hero-content .subtitle {
   margin-left: 0;
+}
+
+.hero-content {
+  color: var(--text);
 }
 
 @media (max-width: 760px) {

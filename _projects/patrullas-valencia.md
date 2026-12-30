@@ -20,6 +20,16 @@ tag_pills:
   - { label: "Python", group: data }
 tech: [python, pandas, scikit-learn, xgboost, sql, jupyter, streamlit]
 repo_url: "https://github.com/robervx/patrullas-valencia"
+problem_es: "La sala de coordinación decide, en gran medida a ojo, cuántas patrullas hacen falta cada turno — un criterio que funciona, pero es difícil de transferir, auditar o anticipar."
+problem_en: "The coordination room decides how many patrols are needed each shift mostly by experience — a judgment call that works, but is hard to transfer, audit or anticipate."
+approach_es: "Cruzar el histórico de intervenciones, la dotación real y el calendario de eventos de la ciudad para entrenar un modelo de gradient boosting (XGBoost) que estime la carga por turno."
+approach_en: "Cross historical interventions, real staffing and the city's event calendar to train a gradient-boosting model (XGBoost) that estimates workload per shift."
+built_es: "Un pipeline en Python (pandas, scikit-learn, XGBoost) más un simulador interactivo que muestra cómo cambia la previsión de patrullas según meteorología, tipo de día y eventos cercanos."
+built_en: "A Python pipeline (pandas, scikit-learn, XGBoost) plus an interactive simulator showing how the patrol forecast changes with weather, day type and nearby events."
+impact_es: "Con datos sintéticos, el modelo se queda en un error medio de poco más de media patrulla por turno — suficiente como referencia, no como decisión automática."
+impact_en: "On synthetic data, the model lands at a mean error of just over half a patrol per shift — enough to use as a reference, not as an automatic decision."
+learned_es: "Un modelo no sustituye el criterio operativo: el objetivo es darle un punto de partida basado en datos, no automatizar la decisión."
+learned_en: "A model doesn't replace operational judgment: the goal is to give it a data-based starting point, not to automate the call."
 ---
 
 ## Contexto

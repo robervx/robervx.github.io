@@ -1,3 +1,27 @@
+const themeToggle = document.getElementById("theme-toggle");
+
+function setTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+
+  if (themeToggle) {
+    themeToggle.setAttribute(
+      "aria-label",
+      theme === "dark" ? "Cambiar a modo claro" : "Cambiar a modo oscuro"
+    );
+  }
+
+  localStorage.setItem("preferredTheme", theme);
+}
+
+if (themeToggle) {
+  setTheme(document.documentElement.getAttribute("data-theme") || "light");
+
+  themeToggle.addEventListener("click", () => {
+    const current = document.documentElement.getAttribute("data-theme");
+    setTheme(current === "dark" ? "light" : "dark");
+  });
+}
+
 const languageToggle = document.getElementById("language-toggle");
 const translatableElements = document.querySelectorAll("[data-es][data-en]");
 const filterButtons = document.querySelectorAll(".filter");
@@ -79,6 +103,22 @@ const revealTargets = document.querySelectorAll(
 
 revealTargets.forEach((el) => el.classList.add("reveal"));
 
+// Stagger elements that share a parent (cards in the project grid, steps in
+// the method timeline) so they cascade in one after another instead of all
+// appearing at the same instant.
+const staggerSiblings = new Map();
+revealTargets.forEach((el) => {
+  const group = staggerSiblings.get(el.parentElement) || [];
+  group.push(el);
+  staggerSiblings.set(el.parentElement, group);
+});
+staggerSiblings.forEach((group) => {
+  if (group.length < 2) return;
+  group.forEach((el, index) => {
+    el.style.setProperty("--reveal-delay", `${Math.min(index * 70, 350)}ms`);
+  });
+});
+
 if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
   revealTargets.forEach((el) => el.classList.add("in"));
 } else {
@@ -154,3 +194,18 @@ document.querySelectorAll(".explainer").forEach((widget) => {
     setTimeout(() => output.classList.remove("pulse"), 350);
   });
 });
+
+// --- Reading progress bar (project pages only) ------------------------
+const progressBar = document.querySelector(".reading-progress span");
+
+if (progressBar) {
+  const updateProgress = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
+    progressBar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+  };
+
+  document.addEventListener("scroll", updateProgress, { passive: true });
+  window.addEventListener("resize", updateProgress);
+  updateProgress();
+}

@@ -23,6 +23,16 @@ tag_pills:
   - { label: "Public Participation", group: comm }
 tech: [excel, flourish]
 demo_url: "https://public.flourish.studio/visualisation/30742178/"
+problem_es: "¿Los distritos con mayor renta registran más quejas y sugerencias por habitante? Una pregunta concreta de participación ciudadana, explorada sin presuponer la respuesta."
+problem_en: "Do wealthier districts file more complaints and suggestions per resident? A concrete civic-participation question, explored without presupposing the answer."
+approach_es: "Cruzar el Atlas de renta, el Padrón y los registros municipales de quejas y sugerencias de 2023, calculando una tasa por 1.000 habitantes para no confundir recuento con tamaño de distrito."
+approach_en: "Cross the income atlas, the municipal register and 2023's complaints-and-suggestions records, computing a rate per 1,000 residents so raw counts don't just reflect district size."
+built_es: "Un gráfico de burbujas interactivo en Flourish (renta × tasa de quejas × población), documentado en una hoja de cálculo con pestaña aparte de fuentes y limitaciones."
+built_en: "An interactive bubble chart in Flourish (income × complaint rate × population), documented in a spreadsheet with a separate sources-and-limitations sheet."
+impact_es: "Diferencias claras entre distritos, pero sin relación uniforme entre renta y quejas — la comparación usa solo el 17,7 % de las solicitudes con distrito de residencia identificado, así que no permite afirmar causalidad."
+impact_en: "Clear differences between districts, but no uniform relationship between income and complaints — the comparison uses only 17.7% of requests with an identified home district, so it can't support a causal claim."
+learned_es: "Preparar una visualización honesta implica decidir antes de diseñar: definir la pregunta, fijar un periodo común y comprobar qué parte de los datos puede usarse de verdad — el gráfico fue la parte más rápida."
+learned_en: "An honest visualization is decided before it's designed: framing the question, fixing a common period, and checking how much of the data can actually be used — the chart itself was the fastest part."
 ---
 
 ## Contexto
