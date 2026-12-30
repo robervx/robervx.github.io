@@ -9,5 +9,11 @@
     <a href="{{ '/#contact' | relative_url }}" data-es="Contacto" data-en="Contact">Contacto</a>
   </nav>
 
-  <button id="language-toggle" class="language-toggle" type="button">EN</button>
+  <div class="nav-toggles">
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar a modo oscuro">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 4.5a1 1 0 0 1-1-1V2a1 1 0 1 1 2 0v1.5a1 1 0 0 1-1 1Zm0 17a1 1 0 0 1-1-1V19a1 1 0 1 1 2 0v1.5a1 1 0 0 1-1 1ZM4.5 13H3a1 1 0 1 1 0-2h1.5a1 1 0 1 1 0 2Zm17 0H20a1 1 0 1 1 0-2h1.5a1 1 0 1 1 0 2ZM6.34 7.76a1 1 0 0 1-.71-.29L4.57 6.4a1 1 0 0 1 1.41-1.41l1.07 1.06a1 1 0 0 1-.71 1.71Zm12.02 12.02a1 1 0 0 1-.71-.29l-1.06-1.07a1 1 0 0 1 1.41-1.41l1.07 1.06a1 1 0 0 1-.71 1.71ZM5.28 19.07a1 1 0 0 1-.71-1.7l1.06-1.07a1 1 0 1 1 1.41 1.41l-1.06 1.07a1 1 0 0 1-.7.29Zm12.72-12.73a1 1 0 0 1-.71-1.7l1.06-1.07a1 1 0 1 1 1.41 1.41l-1.06 1.07a1 1 0 0 1-.7.29ZM12 17a5 5 0 1 1 0-10 5 5 0 0 1 0 10Z"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M21.64 13.03a1 1 0 0 0-1.05-.14 8 8 0 0 1-10.48-10.48 1 1 0 0 0-1.3-1.3A10 10 0 1 0 22 14.37a1 1 0 0 0-.36-1.34Z"/></svg>
+    </button>
+    <button id="language-toggle" class="language-toggle" type="button">EN</button>
+  </div>
 </header>
